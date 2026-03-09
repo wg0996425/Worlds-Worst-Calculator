@@ -6,14 +6,23 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
+    android:background="?attr/colorSurface"
     tools:context=".MainActivity"
 >
 
+    <ImageView
+        style="@style/Icon"
+        android:id="@+id/logoImageView"
+        android:contentDescription="App Logo"
+        android:src="@drawable/calculator_icon"
+        app:tint="?attr/colorSecondary" />
+
     <TextView
+        style="@style/Title"
         android:id="@+id/welcomeTitleText"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="World's Best Calculator!" />
+        android:text="@string/title" />
 
     <TextView
         android:id="@+id/numberOneText"
@@ -27,29 +36,33 @@
         android:layout_height="wrap_content"
         android:hint="Enter the first number" />
 
-    <Button
-        android:id="@+id/operatorAddition"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="+" />
+    <RadioGroup
+        android:id="@+id/radioButtonGroup">
 
-    <Button
-        android:id="@+id/operatorSubtraction"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="-" />
+        <RadioButton
+            android:id="@+id/operatorAddition"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="+" />
 
-    <Button
-        android:id="@+id/operatorMultiplication"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="*" />
+        <RadioButton
+            android:id="@+id/operatorSubtraction"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="-" />
 
-    <Button
-        android:id="@+id/operatorDivision"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="/" />
+        <RadioButton
+            android:id="@+id/operatorMultiplication"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="*" />
+
+        <RadioButton
+            android:id="@+id/operatorDivision"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="/" />
+    </RadioGroup>
 
     <TextView
         android:id="@+id/numberTwoText"
@@ -58,13 +71,15 @@
         android:text="Second Number: " />
 
     <EditText
+
         android:id="@+id/numberTwoEditText"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="Enter the second number" />
 
     <Button
-        android:id="@+id/tableBackButton"
+        style="@style/Button"
+        android:id="@+id/computeButton"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Submit!" />

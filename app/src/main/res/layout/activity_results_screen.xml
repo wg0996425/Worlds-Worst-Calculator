@@ -6,6 +6,36 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
+    android:background="?attr/colorSurface"
     tools:context=".ResultsScreen">
+
+    <ImageView
+        style="@style/Icon"
+        android:id="@+id/logoImageView"
+        android:contentDescription="App Logo"
+        android:src="@drawable/calculator_icon"
+        app:tint="?attr/colorSecondary" />
+
+    <TextView
+        style="@style/Title"
+        android:id="@+id/welcomeTitleText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/title" />
+
+    <TextView
+        android:id="@+id/resultsText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="32sp"
+        android:layout_gravity="center_horizontal"
+        android:text="Nothing was sent over!" />
+
+    <Button
+        style="@style/Button"
+        android:id="@+id/backToCalculatorButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Back to Calculator" />
 
 </LinearLayout>

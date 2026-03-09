@@ -6,4 +6,10 @@
     </style>
 
     <style name="Theme.WorldsWostCalculator" parent="Base.Theme.WorldsWostCalculator" />
+
+    <style name="Theme.WorldsWostCalculator.CalculatorTheme" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#4A5A47</item>
+        <item name="colorSecondary">#65796A</item>
+        <item name="colorSurface">#E4FFEB</item>
+    </style>
 </resources>
